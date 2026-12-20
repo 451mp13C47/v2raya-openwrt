@@ -43,7 +43,7 @@ endef
 
 define Package/v2ray-core
   $(call Package/v2ray/template)
-  DEPENDS:=$(GO_ARCH_DEPENDS) +ca-bundle
+  DEPENDS:=$(GO_ARCH_DEPENDS) +ca-certificates
 endef
 
 define Package/v2ray-extra
