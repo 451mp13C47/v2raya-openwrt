@@ -39,7 +39,7 @@ define Package/xray-core
   SECTION:=net
   CATEGORY:=Network
   URL:=https://xtls.github.io
-  DEPENDS:=$(GO_ARCH_DEPENDS) +ca-bundle
+  DEPENDS:=$(GO_ARCH_DEPENDS) +ca-certificates
 endef
 
 define Package/xray-core/description
